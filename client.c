@@ -3,6 +3,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include "libft/libft.h"
+
 volatile sig_atomic_t ack = 0;
 
 void	ack_handler(int sig)
